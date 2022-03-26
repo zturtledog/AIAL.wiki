@@ -8,7 +8,7 @@ cll or Callstack Library Link
 
 this language links librarys to the files.
 
-the 'using' keyword links librarys to the module
+the 'using' keyword links librarys to the module\
 the 'package' keyword bundles files to the module
 
 example:
