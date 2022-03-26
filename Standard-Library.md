@@ -36,3 +36,10 @@ move the previus input into given varible.
     cll put-input inp    ;put the gained input into inp
     cll print $inp       ;print inp
 ```
+
+## exit
+exit the program with given code
+
+```ruby
+    cll exit 0
+```
