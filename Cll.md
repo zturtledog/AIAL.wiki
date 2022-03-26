@@ -11,6 +11,8 @@ this language links librarys to the files.
 the 'using' keyword links librarys to the module\
 the 'package' keyword bundles files to the module
 
+the order in which files are added, are the order in which they are added.
+
 example:
 
 ```java
