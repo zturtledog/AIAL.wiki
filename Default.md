@@ -75,3 +75,8 @@ example:
 ## def
 ## or
 ## del
+## if
+## cll
+## halt 
+## run
+## llp
